@@ -2,17 +2,17 @@
 
 ## Student Information
 
-- Student name:
-- Week:
-- Lab:
-- Date:
+- Student name: Daniel E Salazar Gomez
+- Week: 13 - 14
+- Lab: 01
+- Date: 12/09/2026
 
 ## AI Use
 
 Did you use an AI tool for this lab?
 
 - [ ] Yes
-- [ ] No
+- [X ] No
 
 If yes, complete the sections below. If no, write “No AI tool was used” under Summary.
 
